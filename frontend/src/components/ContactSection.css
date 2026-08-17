@@ -1,0 +1,94 @@
+.contact-section {
+  background: linear-gradient(135deg, #1B0F3B, #12082B);
+  color: #FBF7FF;
+  padding: 96px 24px;
+}
+
+.contact-container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.contact-eyebrow {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 12px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: #4ECDC4;
+}
+
+.contact-heading {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 30px;
+  font-weight: 700;
+  margin-top: 12px;
+}
+
+.contact-grid {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.contact-card {
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.05);
+  padding: 20px;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.contact-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(255, 201, 60, 0.4);
+}
+
+.contact-label {
+  display: block;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: #FFC93C;
+}
+
+.contact-card p {
+  margin-top: 8px;
+  font-size: 14px;
+  color: rgba(251, 247, 255, 0.8);
+  font-family: -apple-system, Segoe UI, Roboto, sans-serif;
+  line-height: 1.6;
+}
+
+.contact-card a {
+  color: #FF6B9D;
+  text-decoration: none;
+}
+
+.contact-card a:hover {
+  text-decoration: underline;
+}
+
+.contact-brand {
+  margin-top: 48px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-family: -apple-system, Segoe UI, Roboto, sans-serif;
+  font-size: 13px;
+  color: rgba(251, 247, 255, 0.6);
+}
+
+.contact-brand-logo {
+  background: #ffffff;
+  border-radius: 999px;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (max-width: 700px) {
+  .contact-grid { grid-template-columns: repeat(2, 1fr); }
+}

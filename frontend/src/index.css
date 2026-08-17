@@ -1,0 +1,78 @@
+/* ============================================================
+   Global stylesheet — reset, fonts, and shared animation
+   keyframes/utility classes used across component CSS files.
+   Each component/page has its own dedicated .css file that
+   imports alongside its .jsx (see src/components and src/pages).
+   ============================================================ */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #F6F1E4;
+  color: #1B0F3B;
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+a {
+  color: inherit;
+}
+
+/* Shared keyframes — referenced by name in individual component CSS files */
+@keyframes diufloat {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-22px) rotate(8deg); }
+}
+
+@keyframes diubob {
+  0%, 100% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-10px) scale(1.04); }
+}
+
+@keyframes diupulse {
+  0%, 100% { opacity: 0.5; }
+  50% { opacity: 1; }
+}
+
+@keyframes diushimmer {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Shared utility classes used by more than one component */
+.gradient-text {
+  background-image: linear-gradient(90deg, #FFC93C, #FF6B9D, #4ECDC4);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: diushimmer 5s ease infinite;
+}
+
+.tilt-card {
+  transition: transform 0.2s ease-out, box-shadow 0.2s ease-out;
+}
+.tilt-card:hover {
+  transform: translateY(-6px) scale(1.02);
+}
+
+.focus-ring:focus-visible {
+  outline: 2px solid #FFC93C;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

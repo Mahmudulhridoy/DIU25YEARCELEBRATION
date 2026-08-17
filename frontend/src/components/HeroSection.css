@@ -1,0 +1,181 @@
+.hero-section {
+  position: relative;
+  overflow: hidden;
+  color: #F6F1E4;
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  background-image: url('/images/hero-arch-sunset.jpg');
+  background-size: cover;
+  background-position: center 30%;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(18, 8, 43, 0.55) 0%, rgba(27, 15, 59, 0.75) 55%, rgba(18, 8, 43, 0.95) 100%);
+}
+
+.hero-glow {
+  position: absolute;
+  border-radius: 999px;
+  filter: blur(70px);
+  pointer-events: none;
+}
+
+.hero-glow--pink {
+  top: -64px;
+  right: -64px;
+  width: 288px;
+  height: 288px;
+  background: #EC4899;
+  opacity: 0.4;
+}
+
+.hero-glow--teal {
+  bottom: -96px;
+  left: -64px;
+  width: 320px;
+  height: 320px;
+  background: #4ECDC4;
+  opacity: 0.3;
+}
+
+.hero-inner {
+  position: relative;
+  z-index: 10;
+  max-width: 1100px;
+  margin: 0 auto;
+  min-height: 92vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 96px 24px;
+}
+
+.hero-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  width: fit-content;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 201, 60, 0.5);
+  background: rgba(0, 0, 0, 0.25);
+  padding: 8px 16px;
+  backdrop-filter: blur(4px);
+}
+
+.hero-eyebrow p {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 12px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: #FFC93C;
+}
+
+.hero-heading {
+  margin-top: 24px;
+  max-width: 760px;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 52px;
+  font-weight: 700;
+  line-height: 1.05;
+  text-shadow: 0 4px 24px rgba(0, 0, 0, 0.4);
+}
+
+.hero-lede {
+  margin-top: 24px;
+  max-width: 560px;
+  font-size: 18px;
+  color: rgba(246, 241, 228, 0.9);
+  font-family: -apple-system, Segoe UI, Roboto, sans-serif;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
+}
+
+.hero-btn-row {
+  margin-top: 40px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+}
+
+.hero-btn-primary,
+.hero-btn-secondary {
+  border-radius: 999px;
+  padding: 16px 32px;
+  font-family: -apple-system, Segoe UI, Roboto, sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+  display: inline-block;
+}
+
+.hero-btn-primary {
+  border: none;
+  color: #12082B;
+  background: linear-gradient(90deg, #FFC93C, #FF8C42);
+  box-shadow: 0 8px 20px rgba(255, 140, 66, 0.3);
+}
+
+.hero-btn-secondary {
+  border: 1px solid rgba(246, 241, 228, 0.4);
+  background: rgba(0, 0, 0, 0.2);
+  color: #F6F1E4;
+  backdrop-filter: blur(4px);
+}
+
+.hero-btn-primary:hover,
+.hero-btn-secondary:hover {
+  transform: scale(1.05);
+}
+
+.hero-btn-secondary:hover {
+  border-color: #4ECDC4;
+  color: #4ECDC4;
+}
+
+.hero-countdown {
+  margin-top: 64px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.hero-countdown-box {
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(0, 0, 0, 0.25);
+  padding: 14px 18px;
+  text-align: center;
+  min-width: 76px;
+  backdrop-filter: blur(4px);
+  animation: diubob 3s ease-in-out infinite;
+}
+
+.hero-countdown-value {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 32px;
+  font-weight: 700;
+  color: #FFC93C;
+  font-variant-numeric: tabular-nums;
+}
+
+.hero-countdown-label {
+  margin-top: 4px;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: rgba(246, 241, 228, 0.6);
+}
+
+@media (max-width: 700px) {
+  .hero-heading { font-size: 34px; }
+}
